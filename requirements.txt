@@ -1,0 +1,12 @@
+crewai>=0.130.0,<0.150.0
+crewai-tools>=0.40.0,<0.50.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+openai>=1.13.3
+langchain>=0.1.0
+langchain-openai>=0.0.1
+requests>=2.0.0
+pypdf>=3.0.0
+serpapi>=1.0.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0
